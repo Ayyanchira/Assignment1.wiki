@@ -25,7 +25,7 @@ Sample Response:
 }
 
 
-2. Login
+**2. Login**
 
 13.59.255.195:5001/api/login
 Sample Request
@@ -45,7 +45,7 @@ Sample Response
 }
 
 
-3. View
+**3. View**
 
 13.59.255.195:5001/api/view
 
@@ -68,7 +68,7 @@ Sample Response
     }
 }
 
-4. Update
+**4. Update**
 
 Link:13.59.255.195:5001/api/update
 
@@ -94,6 +94,6 @@ Sample Response
 }
 
 
----Java Web Tokens----
+**---Java Web Tokens----**
 
 For authentication, the server uses jwt methods to generate token. Token is generated when user logs in. Generated token is then saved in the client side until a log out operation is performed by the user.
