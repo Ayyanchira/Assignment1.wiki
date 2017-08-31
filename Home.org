@@ -1,11 +1,13 @@
 *************Assignment One*************
 
-This project demonstrates server application built using node.js platform with MySQL database and also shows how Android (iOS as well in future) device access the serv* * * * * * * ices.
+This project demonstrates server application built using node.js platform with MySQL database and also shows how Android (iOS as well in future) device access the services.
 Implemented server hosts APIs for Registration, Login, Update and View.
 
 Server APIs----------------
 
-Technology used -  Node.js, MySQL, Amazon AWS with Ubuntu
+Technology used -  Node.js,
+ [[https://github.com/Ayyanchira/Assignment1/wiki/MySQL][MySQL]],
+ Amazon AWS with Ubuntu
 
 
 Client---------------------
