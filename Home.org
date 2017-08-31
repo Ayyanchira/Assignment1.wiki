@@ -5,9 +5,16 @@ Implemented server hosts APIs for Registration, Login, Update and View.
 
 Server APIs----------------
 
+
+
 Technology used -  Node.js,
+
  [[https://github.com/Ayyanchira/Assignment1/wiki/MySQL][MySQL]],
+
+
  Amazon AWS with Ubuntu
+
+
 
 
 Client---------------------
