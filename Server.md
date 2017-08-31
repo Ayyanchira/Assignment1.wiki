@@ -1,8 +1,6 @@
 Server is hosted using AMAZON AWS service with Ubuntu.
 Installation of Node js and MYSQL is prerequisite.
 
-External Package used in Node.js
-
 APIs-
 
 **1. Registration**
